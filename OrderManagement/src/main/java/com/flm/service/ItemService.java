@@ -17,4 +17,6 @@ public interface ItemService {
 	public ItemResponseDTO updateItem(long id, UpdateItemRequestDTO itemRequestDTO);
 
 	public void deleteItemById(long id);
+
+	public ItemResponseDTO updateRating(long itemId, double rating);
 }

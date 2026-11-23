@@ -1,0 +1,515 @@
+2026-11-12T19:40:56.855+05:30  INFO 34784 --- [OrderManagement] [main] c.flm.OrderManagementApplicationTests    : Starting OrderManagementApplicationTests using Java 25.0.2 with PID 34784 (started by FRONTLINES MEDIA in C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement)
+2026-11-12T19:40:56.861+05:30 DEBUG 34784 --- [OrderManagement] [main] c.flm.OrderManagementApplicationTests    : Running with Spring Boot v4.1.2, Spring v7.0.10
+2026-11-12T19:40:56.861+05:30  INFO 34784 --- [OrderManagement] [main] c.flm.OrderManagementApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2026-11-12T19:40:57.900+05:30  INFO 34784 --- [OrderManagement] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-12T19:40:57.970+05:30  INFO 34784 --- [OrderManagement] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 53 ms. Found 3 JPA repository interfaces.
+2026-11-12T19:40:58.793+05:30  INFO 34784 --- [OrderManagement] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-12T19:40:58.853+05:30  INFO 34784 --- [OrderManagement] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-11-12T19:40:59.246+05:30  INFO 34784 --- [OrderManagement] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-12T19:40:59.271+05:30  INFO 34784 --- [OrderManagement] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-12T19:40:59.557+05:30  INFO 34784 --- [OrderManagement] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2a7392a3
+2026-11-12T19:40:59.560+05:30  INFO 34784 --- [OrderManagement] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-12T19:40:59.633+05:30  INFO 34784 --- [OrderManagement] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ordermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: ordermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-12T19:41:00.453+05:30  INFO 34784 --- [OrderManagement] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-12T19:41:00.535+05:30  INFO 34784 --- [OrderManagement] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T19:41:00.710+05:30  INFO 34784 --- [OrderManagement] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-12T19:41:01.587+05:30  WARN 34784 --- [OrderManagement] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-12T19:41:02.871+05:30  INFO 34784 --- [OrderManagement] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-11-12T19:41:02.996+05:30  INFO 34784 --- [OrderManagement] [main] c.flm.OrderManagementApplicationTests    : Started OrderManagementApplicationTests in 6.495 seconds (process running for 7.735)
+2026-11-12T19:41:03.094+05:30  WARN 34784 --- [OrderManagement] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-12T19:41:03.095+05:30  WARN 34784 --- [OrderManagement] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-12T19:41:03.655+05:30  INFO 34784 --- [OrderManagement] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T19:41:03.659+05:30  INFO 34784 --- [OrderManagement] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-11-12T19:41:03.669+05:30  INFO 34784 --- [OrderManagement] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-11-12T19:49:42.091+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Starting OrderManagementApplication using Java 25.0.2 with PID 17068 (C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement\target\classes started by FRONTLINES MEDIA in C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement)
+2026-11-12T19:49:42.094+05:30 DEBUG 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Running with Spring Boot v4.1.2, Spring v7.0.10
+2026-11-12T19:49:42.094+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-11-12T19:49:42.138+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-11-12T19:49:42.138+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-11-12T19:49:43.059+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-12T19:49:43.117+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 47 ms. Found 3 JPA repository interfaces.
+2026-11-12T19:49:44.020+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8000 (http)
+2026-11-12T19:49:44.036+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-12T19:49:44.036+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-12T19:49:44.091+05:30  INFO 17068 --- [OrderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1953 ms
+2026-11-12T19:49:44.580+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-12T19:49:44.621+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-11-12T19:49:44.951+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-12T19:49:44.977+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-12T19:49:45.239+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@28c80be4
+2026-11-12T19:49:45.242+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-12T19:49:45.327+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ordermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: ordermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-12T19:49:46.183+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-12T19:49:46.261+05:30  INFO 17068 --- [OrderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T19:49:46.411+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-12T19:49:47.349+05:30  WARN 17068 --- [OrderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-12T19:49:48.633+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-11-12T19:49:48.719+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8000 (http) with context path '/'
+2026-11-12T19:49:48.731+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Started OrderManagementApplication in 7.074 seconds (process running for 7.549)
+2026-11-12T19:49:48.813+05:30  WARN 17068 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-12T19:49:48.813+05:30  WARN 17068 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-12T19:49:57.995+05:30  INFO 17068 --- [OrderManagement] [http-nio-8000-exec-1] o.apache.tomcat.util.http.parser.Cookie  : A cookie header was received [g_state={"i_l":0,"i_ll":1793608544796,"i_e":{"enable_itp_optimization":24},"i_et":1793608544796,"i_b":"jrf4+usF3iDUio8woEdCK+ZbbVy8ZURqaRPVbBj0GkI"}] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+2026-11-12T19:49:58.007+05:30  INFO 17068 --- [OrderManagement] [http-nio-8000-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-12T19:49:58.008+05:30  INFO 17068 --- [OrderManagement] [http-nio-8000-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-12T19:49:58.010+05:30  INFO 17068 --- [OrderManagement] [http-nio-8000-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-11-12T19:49:58.701+05:30  INFO 17068 --- [OrderManagement] [http-nio-8000-exec-9] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 414 ms
+2026-11-12T19:50:11.179+05:30  INFO 17068 --- [OrderManagement] [http-nio-8000-exec-10] com.flm.aspect.LoggingAspect             : Entering into method
+2026-11-12T19:51:03.077+05:30  INFO 17068 --- [OrderManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-11-12T19:51:03.088+05:30  INFO 17068 --- [OrderManagement] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-12T19:51:03.096+05:30  INFO 17068 --- [OrderManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-12T19:51:03.103+05:30  INFO 17068 --- [OrderManagement] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T19:51:03.107+05:30  INFO 17068 --- [OrderManagement] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-11-12T19:51:03.114+05:30  INFO 17068 --- [OrderManagement] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-11-12T19:51:03.248+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Starting OrderManagementApplication using Java 25.0.2 with PID 17068 (C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement\target\classes started by FRONTLINES MEDIA in C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement)
+2026-11-12T19:51:03.249+05:30 DEBUG 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Running with Spring Boot v4.1.2, Spring v7.0.10
+2026-11-12T19:51:03.249+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-11-12T19:51:03.491+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-12T19:51:03.504+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 3 JPA repository interfaces.
+2026-11-12T19:51:03.649+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8000 (http)
+2026-11-12T19:51:03.650+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-12T19:51:03.650+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-12T19:51:03.675+05:30  INFO 17068 --- [OrderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 423 ms
+2026-11-12T19:51:03.782+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-12T19:51:03.803+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-12T19:51:03.804+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-11-12T19:51:03.815+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@491ac4a1
+2026-11-12T19:51:03.816+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-11-12T19:51:03.817+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ordermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: ordermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-12T19:51:03.893+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-12T19:51:03.906+05:30  INFO 17068 --- [OrderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T19:51:04.095+05:30  WARN 17068 --- [OrderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-12T19:51:04.467+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-11-12T19:51:04.484+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8000 (http) with context path '/'
+2026-11-12T19:51:04.487+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Started OrderManagementApplication in 1.27 seconds (process running for 83.305)
+2026-11-12T19:51:04.488+05:30  WARN 17068 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-12T19:51:04.488+05:30  WARN 17068 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-12T19:51:04.489+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-11-12T19:51:07.880+05:30  INFO 17068 --- [OrderManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-11-12T19:51:07.883+05:30  INFO 17068 --- [OrderManagement] [Thread-5] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-12T19:51:07.891+05:30  INFO 17068 --- [OrderManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-12T19:51:07.897+05:30  INFO 17068 --- [OrderManagement] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T19:51:07.899+05:30  INFO 17068 --- [OrderManagement] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-11-12T19:51:07.906+05:30  INFO 17068 --- [OrderManagement] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-11-12T19:51:07.983+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Starting OrderManagementApplication using Java 25.0.2 with PID 17068 (C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement\target\classes started by FRONTLINES MEDIA in C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement)
+2026-11-12T19:51:07.983+05:30 DEBUG 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Running with Spring Boot v4.1.2, Spring v7.0.10
+2026-11-12T19:51:07.983+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-11-12T19:51:08.174+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-12T19:51:08.190+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 14 ms. Found 3 JPA repository interfaces.
+2026-11-12T19:51:08.316+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8000 (http)
+2026-11-12T19:51:08.317+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-12T19:51:08.317+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-12T19:51:08.337+05:30  INFO 17068 --- [OrderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 352 ms
+2026-11-12T19:51:08.427+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-12T19:51:08.456+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-12T19:51:08.456+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-11-12T19:51:08.470+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@17801c1b
+2026-11-12T19:51:08.471+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-11-12T19:51:08.473+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ordermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: ordermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-12T19:51:08.568+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-12T19:51:08.584+05:30  INFO 17068 --- [OrderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T19:51:08.715+05:30  WARN 17068 --- [OrderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-12T19:51:09.076+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-11-12T19:51:09.092+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8000 (http) with context path '/'
+2026-11-12T19:51:09.095+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Started OrderManagementApplication in 1.13 seconds (process running for 87.913)
+2026-11-12T19:51:09.098+05:30  WARN 17068 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-12T19:51:09.098+05:30  WARN 17068 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-12T19:51:09.099+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-11-12T19:51:15.543+05:30  INFO 17068 --- [OrderManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-11-12T19:51:15.545+05:30  INFO 17068 --- [OrderManagement] [Thread-9] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-12T19:51:15.553+05:30  INFO 17068 --- [OrderManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-12T19:51:15.557+05:30  INFO 17068 --- [OrderManagement] [Thread-9] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T19:51:15.558+05:30  INFO 17068 --- [OrderManagement] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-11-12T19:51:15.564+05:30  INFO 17068 --- [OrderManagement] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2026-11-12T19:51:15.643+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Starting OrderManagementApplication using Java 25.0.2 with PID 17068 (C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement\target\classes started by FRONTLINES MEDIA in C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement)
+2026-11-12T19:51:15.643+05:30 DEBUG 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Running with Spring Boot v4.1.2, Spring v7.0.10
+2026-11-12T19:51:15.643+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-11-12T19:51:15.854+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-12T19:51:15.874+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 17 ms. Found 3 JPA repository interfaces.
+2026-11-12T19:51:15.984+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8000 (http)
+2026-11-12T19:51:15.985+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-12T19:51:15.985+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-12T19:51:16.007+05:30  INFO 17068 --- [OrderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 362 ms
+2026-11-12T19:51:16.102+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-12T19:51:16.126+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-12T19:51:16.126+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-11-12T19:51:16.136+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@64fb4bb0
+2026-11-12T19:51:16.138+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-11-12T19:51:16.141+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ordermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: ordermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-12T19:51:16.218+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-12T19:51:16.232+05:30  INFO 17068 --- [OrderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T19:51:16.363+05:30  WARN 17068 --- [OrderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-12T19:51:16.754+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-11-12T19:51:16.773+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8000 (http) with context path '/'
+2026-11-12T19:51:16.775+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Started OrderManagementApplication in 1.152 seconds (process running for 95.593)
+2026-11-12T19:51:16.776+05:30  WARN 17068 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-12T19:51:16.778+05:30  WARN 17068 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-12T19:51:16.778+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-11-12T19:51:28.081+05:30  INFO 17068 --- [OrderManagement] [http-nio-8000-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-12T19:51:28.081+05:30  INFO 17068 --- [OrderManagement] [http-nio-8000-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-12T19:51:28.083+05:30  INFO 17068 --- [OrderManagement] [http-nio-8000-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-11-12T19:51:28.086+05:30  INFO 17068 --- [OrderManagement] [http-nio-8000-exec-3] com.flm.aspect.LoggingAspect             : Entering into method
+2026-11-12T19:51:28.102+05:30  INFO 17068 --- [OrderManagement] [http-nio-8000-exec-3] com.flm.aspect.LoggingAspect             : Returning from method
+2026-11-12T19:52:41.264+05:30  INFO 17068 --- [OrderManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-11-12T19:52:41.267+05:30  INFO 17068 --- [OrderManagement] [Thread-13] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-12T19:52:41.278+05:30  INFO 17068 --- [OrderManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-12T19:52:41.282+05:30  INFO 17068 --- [OrderManagement] [Thread-13] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T19:52:41.283+05:30  INFO 17068 --- [OrderManagement] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2026-11-12T19:52:41.288+05:30  INFO 17068 --- [OrderManagement] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2026-11-12T19:52:41.372+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Starting OrderManagementApplication using Java 25.0.2 with PID 17068 (C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement\target\classes started by FRONTLINES MEDIA in C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement)
+2026-11-12T19:52:41.373+05:30 DEBUG 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Running with Spring Boot v4.1.2, Spring v7.0.10
+2026-11-12T19:52:41.373+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-11-12T19:52:41.540+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-12T19:52:41.556+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 15 ms. Found 3 JPA repository interfaces.
+2026-11-12T19:52:41.686+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8000 (http)
+2026-11-12T19:52:41.688+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-12T19:52:41.688+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-12T19:52:41.712+05:30  INFO 17068 --- [OrderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 338 ms
+2026-11-12T19:52:41.800+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-12T19:52:41.825+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-12T19:52:41.827+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-11-12T19:52:41.839+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6ad174fd
+2026-11-12T19:52:41.839+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-11-12T19:52:41.842+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ordermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: ordermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-12T19:52:41.933+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-12T19:52:41.945+05:30  INFO 17068 --- [OrderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T19:52:42.085+05:30  WARN 17068 --- [OrderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-12T19:52:42.475+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-11-12T19:52:42.500+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8000 (http) with context path '/'
+2026-11-12T19:52:42.503+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Started OrderManagementApplication in 1.149 seconds (process running for 181.32)
+2026-11-12T19:52:42.504+05:30  WARN 17068 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-12T19:52:42.504+05:30  WARN 17068 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-12T19:52:42.504+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-11-12T19:53:14.250+05:30  INFO 17068 --- [OrderManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-11-12T19:53:14.252+05:30  INFO 17068 --- [OrderManagement] [Thread-17] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-12T19:53:14.261+05:30  INFO 17068 --- [OrderManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-12T19:53:14.265+05:30  INFO 17068 --- [OrderManagement] [Thread-17] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T19:53:14.266+05:30  INFO 17068 --- [OrderManagement] [Thread-17] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2026-11-12T19:53:14.273+05:30  INFO 17068 --- [OrderManagement] [Thread-17] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+2026-11-12T19:53:14.355+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Starting OrderManagementApplication using Java 25.0.2 with PID 17068 (C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement\target\classes started by FRONTLINES MEDIA in C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement)
+2026-11-12T19:53:14.355+05:30 DEBUG 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Running with Spring Boot v4.1.2, Spring v7.0.10
+2026-11-12T19:53:14.355+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-11-12T19:53:14.525+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-12T19:53:14.537+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 3 JPA repository interfaces.
+2026-11-12T19:53:14.651+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8000 (http)
+2026-11-12T19:53:14.651+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-12T19:53:14.651+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-12T19:53:14.672+05:30  INFO 17068 --- [OrderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 316 ms
+2026-11-12T19:53:14.770+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-12T19:53:14.804+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-12T19:53:14.805+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Starting...
+2026-11-12T19:53:14.816+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1c1824ed
+2026-11-12T19:53:14.817+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Start completed.
+2026-11-12T19:53:14.818+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ordermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: ordermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-12T19:53:14.869+05:30  INFO 17068 --- [OrderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-12T19:53:14.881+05:30  INFO 17068 --- [OrderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T19:53:15.006+05:30  WARN 17068 --- [OrderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-12T19:53:15.331+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-11-12T19:53:15.345+05:30  INFO 17068 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8000 (http) with context path '/'
+2026-11-12T19:53:15.347+05:30  INFO 17068 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Started OrderManagementApplication in 1.009 seconds (process running for 214.165)
+2026-11-12T19:53:15.347+05:30  WARN 17068 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-12T19:53:15.348+05:30  WARN 17068 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-12T19:53:15.348+05:30  INFO 17068 --- [OrderManagement] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-11-12T19:53:22.100+05:30  INFO 17068 --- [OrderManagement] [http-nio-8000-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-12T19:53:22.101+05:30  INFO 17068 --- [OrderManagement] [http-nio-8000-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-12T19:53:22.103+05:30  INFO 17068 --- [OrderManagement] [http-nio-8000-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-11-12T19:53:22.110+05:30  INFO 17068 --- [OrderManagement] [http-nio-8000-exec-2] com.flm.aspect.LoggingAspect             : Entering into method : getItemById
+2026-11-12T19:53:22.119+05:30  INFO 17068 --- [OrderManagement] [http-nio-8000-exec-2] com.flm.aspect.LoggingAspect             : Returning from method : getItemById
+2026-11-12T20:00:25.830+05:30  INFO 36908 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Starting OrderManagementApplication using Java 25.0.2 with PID 36908 (C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement\target\classes started by FRONTLINES MEDIA in C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement)
+2026-11-12T20:00:25.833+05:30 DEBUG 36908 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Running with Spring Boot v4.1.2, Spring v7.0.10
+2026-11-12T20:00:25.834+05:30  INFO 36908 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-11-12T20:00:25.878+05:30  INFO 36908 --- [OrderManagement] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-11-12T20:00:25.879+05:30  INFO 36908 --- [OrderManagement] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-11-12T20:00:26.858+05:30  INFO 36908 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-12T20:00:26.914+05:30  INFO 36908 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 49 ms. Found 3 JPA repository interfaces.
+2026-11-12T20:00:27.824+05:30  INFO 36908 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8000 (http)
+2026-11-12T20:00:27.838+05:30  INFO 36908 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-12T20:00:27.838+05:30  INFO 36908 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-12T20:00:27.880+05:30  INFO 36908 --- [OrderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2000 ms
+2026-11-12T20:00:28.329+05:30  INFO 36908 --- [OrderManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-12T20:00:28.368+05:30  INFO 36908 --- [OrderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-11-12T20:00:28.688+05:30  INFO 36908 --- [OrderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-12T20:00:28.711+05:30  INFO 36908 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-12T20:00:28.963+05:30  INFO 36908 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1af6c2ad
+2026-11-12T20:00:28.964+05:30  INFO 36908 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-12T20:00:29.035+05:30  INFO 36908 --- [OrderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ordermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: ordermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-12T20:00:29.795+05:30  INFO 36908 --- [OrderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-12T20:00:29.862+05:30  INFO 36908 --- [OrderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T20:00:29.982+05:30  INFO 36908 --- [OrderManagement] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-12T20:00:30.767+05:30  WARN 36908 --- [OrderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-12T20:00:31.779+05:30  INFO 36908 --- [OrderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-11-12T20:00:31.872+05:30  INFO 36908 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8000 (http) with context path '/'
+2026-11-12T20:00:31.887+05:30  INFO 36908 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Started OrderManagementApplication in 6.51 seconds (process running for 6.987)
+2026-11-12T20:00:31.967+05:30  WARN 36908 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-12T20:00:31.967+05:30  WARN 36908 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-12T20:00:37.879+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-1] o.apache.tomcat.util.http.parser.Cookie  : A cookie header was received [g_state={"i_l":0,"i_ll":1793608544796,"i_e":{"enable_itp_optimization":24},"i_et":1793608544796,"i_b":"jrf4+usF3iDUio8woEdCK+ZbbVy8ZURqaRPVbBj0GkI"}] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+2026-11-12T20:00:37.889+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-12T20:00:37.889+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-12T20:00:37.891+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-11-12T20:00:37.964+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-1] com.flm.aspect.LoggingAspect             : Entering into method : getItemById
+2026-11-12T20:00:38.090+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-1] com.flm.aspect.LoggingAspect             : Returning from method : getItemById
+2026-11-12T20:00:43.286+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-4] com.flm.aspect.LoggingAspect             : Entering into method : getItemById
+2026-11-12T20:00:43.292+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-4] com.flm.aspect.LoggingAspect             : Returning from method : getItemById
+2026-11-12T20:01:29.834+05:30  INFO 36908 --- [OrderManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-11-12T20:01:29.844+05:30  INFO 36908 --- [OrderManagement] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-12T20:01:29.857+05:30  INFO 36908 --- [OrderManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-12T20:01:29.866+05:30  INFO 36908 --- [OrderManagement] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T20:01:29.874+05:30  INFO 36908 --- [OrderManagement] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-11-12T20:01:29.882+05:30  INFO 36908 --- [OrderManagement] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-11-12T20:01:29.965+05:30  INFO 36908 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Starting OrderManagementApplication using Java 25.0.2 with PID 36908 (C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement\target\classes started by FRONTLINES MEDIA in C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement)
+2026-11-12T20:01:29.965+05:30 DEBUG 36908 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Running with Spring Boot v4.1.2, Spring v7.0.10
+2026-11-12T20:01:29.966+05:30  INFO 36908 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-11-12T20:01:30.220+05:30  INFO 36908 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-12T20:01:30.240+05:30  INFO 36908 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 3 JPA repository interfaces.
+2026-11-12T20:01:30.417+05:30  INFO 36908 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8000 (http)
+2026-11-12T20:01:30.418+05:30  INFO 36908 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-12T20:01:30.418+05:30  INFO 36908 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-12T20:01:30.449+05:30  INFO 36908 --- [OrderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 482 ms
+2026-11-12T20:01:30.617+05:30  INFO 36908 --- [OrderManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-12T20:01:30.640+05:30  INFO 36908 --- [OrderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-12T20:01:30.642+05:30  INFO 36908 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-11-12T20:01:30.660+05:30  INFO 36908 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3bef814a
+2026-11-12T20:01:30.660+05:30  INFO 36908 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-11-12T20:01:30.661+05:30  INFO 36908 --- [OrderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ordermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: ordermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-12T20:01:30.748+05:30  INFO 36908 --- [OrderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-12T20:01:30.766+05:30  INFO 36908 --- [OrderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T20:01:31.093+05:30  WARN 36908 --- [OrderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-12T20:01:31.576+05:30  INFO 36908 --- [OrderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-11-12T20:01:31.600+05:30  INFO 36908 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8000 (http) with context path '/'
+2026-11-12T20:01:31.604+05:30  INFO 36908 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Started OrderManagementApplication in 1.665 seconds (process running for 66.704)
+2026-11-12T20:01:31.606+05:30  WARN 36908 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-12T20:01:31.606+05:30  WARN 36908 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-12T20:01:31.608+05:30  INFO 36908 --- [OrderManagement] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-11-12T20:01:36.470+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-12T20:01:36.470+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-12T20:01:36.471+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-11-12T20:01:36.477+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-2] com.flm.aspect.LoggingAspect             : Entering into method : getItemById
+2026-11-12T20:01:36.478+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-2] com.flm.aspect.LoggingAspect             : Entering into Service Layer : getItemById
+2026-11-12T20:01:36.488+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-2] com.flm.aspect.LoggingAspect             : Returning From Service Layer : getItemById
+2026-11-12T20:01:36.489+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-2] com.flm.aspect.LoggingAspect             : Returning from method : getItemById
+2026-11-12T20:01:41.900+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-1] com.flm.aspect.LoggingAspect             : Entering into method : getItemById
+2026-11-12T20:01:41.901+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-1] com.flm.aspect.LoggingAspect             : Entering into Service Layer : getItemById
+2026-11-12T20:01:41.908+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-1] com.flm.aspect.LoggingAspect             : Returning From Service Layer : getItemById
+2026-11-12T20:01:41.908+05:30  INFO 36908 --- [OrderManagement] [http-nio-8000-exec-1] com.flm.aspect.LoggingAspect             : Returning from method : getItemById
+2026-11-12T20:09:20.366+05:30  INFO 19136 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Starting OrderManagementApplication using Java 25.0.2 with PID 19136 (C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement\target\classes started by FRONTLINES MEDIA in C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement)
+2026-11-12T20:09:20.369+05:30 DEBUG 19136 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Running with Spring Boot v4.1.2, Spring v7.0.10
+2026-11-12T20:09:20.370+05:30  INFO 19136 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-11-12T20:09:20.416+05:30  INFO 19136 --- [OrderManagement] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-11-12T20:09:20.416+05:30  INFO 19136 --- [OrderManagement] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-11-12T20:09:21.366+05:30  INFO 19136 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-12T20:09:21.419+05:30  INFO 19136 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 45 ms. Found 3 JPA repository interfaces.
+2026-11-12T20:09:22.459+05:30  INFO 19136 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8000 (http)
+2026-11-12T20:09:22.482+05:30  INFO 19136 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-12T20:09:22.484+05:30  INFO 19136 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-12T20:09:22.558+05:30  INFO 19136 --- [OrderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2142 ms
+2026-11-12T20:09:23.042+05:30  INFO 19136 --- [OrderManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-12T20:09:23.086+05:30  INFO 19136 --- [OrderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-11-12T20:09:23.439+05:30  INFO 19136 --- [OrderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-12T20:09:23.465+05:30  INFO 19136 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-12T20:09:23.726+05:30  INFO 19136 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@51134483
+2026-11-12T20:09:23.727+05:30  INFO 19136 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-12T20:09:23.800+05:30  INFO 19136 --- [OrderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ordermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: ordermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-12T20:09:24.603+05:30  INFO 19136 --- [OrderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-12T20:09:24.673+05:30  INFO 19136 --- [OrderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T20:09:24.837+05:30  INFO 19136 --- [OrderManagement] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-12T20:09:25.621+05:30  WARN 19136 --- [OrderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-12T20:09:26.633+05:30  INFO 19136 --- [OrderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-11-12T20:09:26.719+05:30  INFO 19136 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8000 (http) with context path '/'
+2026-11-12T20:09:26.729+05:30  INFO 19136 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Started OrderManagementApplication in 6.797 seconds (process running for 7.268)
+2026-11-12T20:09:26.799+05:30  WARN 19136 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-12T20:09:26.800+05:30  WARN 19136 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-12T20:09:31.345+05:30  INFO 19136 --- [OrderManagement] [http-nio-8000-exec-1] o.apache.tomcat.util.http.parser.Cookie  : A cookie header was received [g_state={"i_l":0,"i_ll":1793608544796,"i_e":{"enable_itp_optimization":24},"i_et":1793608544796,"i_b":"jrf4+usF3iDUio8woEdCK+ZbbVy8ZURqaRPVbBj0GkI"}] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+2026-11-12T20:09:31.355+05:30  INFO 19136 --- [OrderManagement] [http-nio-8000-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-12T20:09:31.355+05:30  INFO 19136 --- [OrderManagement] [http-nio-8000-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-12T20:09:31.357+05:30  INFO 19136 --- [OrderManagement] [http-nio-8000-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-11-12T20:09:31.425+05:30  INFO 19136 --- [OrderManagement] [http-nio-8000-exec-1] com.flm.aspect.LoggingAspect             : Entering into method : getItemById
+2026-11-12T20:09:31.426+05:30  INFO 19136 --- [OrderManagement] [http-nio-8000-exec-1] com.flm.aspect.LoggingAspect             : Entering into Service Layer : getItemById
+2026-11-12T20:09:31.509+05:30  INFO 19136 --- [OrderManagement] [http-nio-8000-exec-1] com.flm.aspect.LoggingAspect             : Returning From Service Layer : getItemById
+2026-11-12T20:09:31.513+05:30  INFO 19136 --- [OrderManagement] [http-nio-8000-exec-1] com.flm.aspect.LoggingAspect             : Returning from method : getItemById
+2026-11-12T20:09:38.060+05:30  INFO 19136 --- [OrderManagement] [http-nio-8000-exec-2] com.flm.aspect.LoggingAspect             : Entering into method : getItemById
+2026-11-12T20:09:38.061+05:30  INFO 19136 --- [OrderManagement] [http-nio-8000-exec-2] com.flm.aspect.LoggingAspect             : Entering into Service Layer : getItemById
+2026-11-12T20:09:38.068+05:30  INFO 19136 --- [OrderManagement] [http-nio-8000-exec-2] com.flm.aspect.LoggingAspect             : Returning From Service Layer : getItemById
+2026-11-12T20:09:38.069+05:30  INFO 19136 --- [OrderManagement] [http-nio-8000-exec-2] com.flm.aspect.LoggingAspect             : Returning from method : getItemById
+2026-11-12T20:10:24.823+05:30  INFO 19136 --- [OrderManagement] [http-nio-8000-exec-3] com.flm.aspect.LoggingAspect             : Entering into method : getItemById
+2026-11-12T20:10:24.823+05:30  INFO 19136 --- [OrderManagement] [http-nio-8000-exec-3] com.flm.aspect.LoggingAspect             : Entering into Service Layer : getItemById
+2026-11-12T20:10:24.833+05:30 ERROR 19136 --- [OrderManagement] [http-nio-8000-exec-3] com.flm.aspect.LoggingAspect             : Exception occured : Item Not Found with Id : 111
+2026-11-12T20:10:24.834+05:30  INFO 19136 --- [OrderManagement] [http-nio-8000-exec-3] com.flm.aspect.LoggingAspect             : Returning From Service Layer : getItemById
+2026-11-12T20:10:24.834+05:30  INFO 19136 --- [OrderManagement] [http-nio-8000-exec-3] com.flm.aspect.LoggingAspect             : Returning from method : getItemById
+2026-11-12T20:10:24.838+05:30  WARN 19136 --- [OrderManagement] [http-nio-8000-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.flm.exceptions.ItemNotFoundException: Item Not Found with Id : 111]
+2026-11-12T20:14:32.687+05:30  INFO 19136 --- [OrderManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-11-12T20:14:32.698+05:30  INFO 19136 --- [OrderManagement] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-12T20:14:32.705+05:30  INFO 19136 --- [OrderManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-12T20:14:32.713+05:30  INFO 19136 --- [OrderManagement] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T20:14:32.717+05:30  INFO 19136 --- [OrderManagement] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-11-12T20:14:32.724+05:30  INFO 19136 --- [OrderManagement] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-11-12T20:14:32.816+05:30  INFO 19136 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Starting OrderManagementApplication using Java 25.0.2 with PID 19136 (C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement\target\classes started by FRONTLINES MEDIA in C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement)
+2026-11-12T20:14:32.816+05:30 DEBUG 19136 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Running with Spring Boot v4.1.2, Spring v7.0.10
+2026-11-12T20:14:32.816+05:30  INFO 19136 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-11-12T20:18:15.649+05:30  INFO 30540 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Starting OrderManagementApplication using Java 25.0.2 with PID 30540 (C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement\target\classes started by FRONTLINES MEDIA in C:\Users\FRONTLINES MEDIA\Downloads\OrderManagement\OrderManagement)
+2026-11-12T20:18:15.653+05:30 DEBUG 30540 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Running with Spring Boot v4.1.2, Spring v7.0.10
+2026-11-12T20:18:15.654+05:30  INFO 30540 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-11-12T20:18:15.698+05:30  INFO 30540 --- [OrderManagement] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-11-12T20:18:15.698+05:30  INFO 30540 --- [OrderManagement] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-11-12T20:18:16.610+05:30  INFO 30540 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-12T20:18:16.665+05:30  INFO 30540 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 46 ms. Found 3 JPA repository interfaces.
+2026-11-12T20:18:17.590+05:30  INFO 30540 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8000 (http)
+2026-11-12T20:18:17.608+05:30  INFO 30540 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-12T20:18:17.609+05:30  INFO 30540 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-12T20:18:17.669+05:30  INFO 30540 --- [OrderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1970 ms
+2026-11-12T20:18:18.190+05:30  INFO 30540 --- [OrderManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-12T20:18:18.243+05:30  INFO 30540 --- [OrderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-11-12T20:18:18.585+05:30  INFO 30540 --- [OrderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-12T20:18:18.608+05:30  INFO 30540 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-12T20:18:18.872+05:30  INFO 30540 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3bfd795
+2026-11-12T20:18:18.874+05:30  INFO 30540 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-12T20:18:18.958+05:30  INFO 30540 --- [OrderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ordermanagement]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: ordermanagement/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-12T20:18:19.754+05:30  INFO 30540 --- [OrderManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-12T20:18:19.819+05:30  INFO 30540 --- [OrderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-12T20:18:20.067+05:30  INFO 30540 --- [OrderManagement] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-12T20:18:20.864+05:30  WARN 30540 --- [OrderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-12T20:18:21.956+05:30  INFO 30540 --- [OrderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2026-11-12T20:18:22.029+05:30  INFO 30540 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8000 (http) with context path '/'
+2026-11-12T20:18:22.038+05:30  INFO 30540 --- [OrderManagement] [restartedMain] com.flm.OrderManagementApplication       : Started OrderManagementApplication in 6.813 seconds (process running for 7.284)
+2026-11-12T20:18:22.103+05:30  WARN 30540 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-12T20:18:22.104+05:30  WARN 30540 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-12T20:18:32.807+05:30  INFO 30540 --- [OrderManagement] [http-nio-8000-exec-2] o.apache.tomcat.util.http.parser.Cookie  : A cookie header was received [g_state={"i_l":0,"i_ll":1793608544796,"i_e":{"enable_itp_optimization":24},"i_et":1793608544796,"i_b":"jrf4+usF3iDUio8woEdCK+ZbbVy8ZURqaRPVbBj0GkI"}] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+2026-11-12T20:18:32.816+05:30  INFO 30540 --- [OrderManagement] [http-nio-8000-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-12T20:18:32.816+05:30  INFO 30540 --- [OrderManagement] [http-nio-8000-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-12T20:18:32.817+05:30  INFO 30540 --- [OrderManagement] [http-nio-8000-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-11-12T20:18:32.882+05:30  INFO 30540 --- [OrderManagement] [http-nio-8000-exec-2] com.flm.aspect.LoggingAspect             : Entering into method : getItemById
+2026-11-12T20:18:32.882+05:30  INFO 30540 --- [OrderManagement] [http-nio-8000-exec-2] com.flm.aspect.LoggingAspect             : Starting Item Service Impl Get Item By Id
+2026-11-12T20:18:32.882+05:30  INFO 30540 --- [OrderManagement] [http-nio-8000-exec-2] com.flm.aspect.LoggingAspect             : Entering into Service Layer : getItemById
+2026-11-12T20:18:32.951+05:30 ERROR 30540 --- [OrderManagement] [http-nio-8000-exec-2] com.flm.aspect.LoggingAspect             : Exception occured : Item Not Found with Id : 111
+2026-11-12T20:18:32.951+05:30  INFO 30540 --- [OrderManagement] [http-nio-8000-exec-2] com.flm.aspect.LoggingAspect             : Returning From Service Layer : getItemById
+2026-11-12T20:18:32.952+05:30  INFO 30540 --- [OrderManagement] [http-nio-8000-exec-2] com.flm.aspect.LoggingAspect             : Returning from method : getItemById
+2026-11-12T20:18:32.978+05:30  WARN 30540 --- [OrderManagement] [http-nio-8000-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.flm.exceptions.ItemNotFoundException: Item Not Found with Id : 111]
+2026-11-12T20:18:41.840+05:30  INFO 30540 --- [OrderManagement] [http-nio-8000-exec-6] com.flm.aspect.LoggingAspect             : Entering into method : getItemById
+2026-11-12T20:18:41.841+05:30  INFO 30540 --- [OrderManagement] [http-nio-8000-exec-6] com.flm.aspect.LoggingAspect             : Starting Item Service Impl Get Item By Id
+2026-11-12T20:18:41.841+05:30  INFO 30540 --- [OrderManagement] [http-nio-8000-exec-6] com.flm.aspect.LoggingAspect             : Entering into Service Layer : getItemById
+2026-11-12T20:18:41.865+05:30  INFO 30540 --- [OrderManagement] [http-nio-8000-exec-6] com.flm.aspect.LoggingAspect             : Returning From Service Layer : getItemById
+2026-11-12T20:18:41.867+05:30  INFO 30540 --- [OrderManagement] [http-nio-8000-exec-6] com.flm.aspect.LoggingAspect             : Retruning from Item Service Impl Get Item By Id
+2026-11-12T20:18:41.867+05:30  INFO 30540 --- [OrderManagement] [http-nio-8000-exec-6] com.flm.aspect.LoggingAspect             : Returning from method : getItemById
