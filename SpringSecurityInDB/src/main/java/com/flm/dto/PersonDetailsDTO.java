@@ -1,0 +1,18 @@
+package com.flm.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+@Builder
+public class PersonDetailsDTO {
+	
+	public int personId;
+	
+	public String username;
+
+}
