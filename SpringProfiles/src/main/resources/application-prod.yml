@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/dummy
+    username: root
+    password: Fayaz78677@
+    driver-class-name: com.mysql.cj.jdbc.Driver
+server:
+  port: 9091

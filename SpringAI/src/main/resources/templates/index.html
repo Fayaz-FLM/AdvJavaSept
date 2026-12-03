@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Imagine Studio</title>
+    <meta name="description" content="Turn your words into images with Spring AI">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+    <!-- Shared design system (buttons, chips, cards, loader...) + home-specific styles -->
+    <link rel="stylesheet" th:href="@{/css/image.css}" href="../static/css/image.css">
+    <link rel="stylesheet" th:href="@{/css/home.css}" href="../static/css/home.css">
+</head>
+<body class="home">
+
+    <!-- Animated background -->
+    <div class="bg" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="blob blob--3"></span>
+        <span class="grid"></span>
+    </div>
+
+    <!-- Header -->
+    <header class="topbar reveal" style="--d: 0ms">
+        <a class="brand" th:href="@{/}" href="#" aria-label="Imagine Studio home">
+            <span class="brand__mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.8L20 10.7l-5 3.6L16.9 21 12 17.3 7.1 21 9 14.3l-5-3.6 6.1-1.9z"/></svg>
+            </span>
+            <span class="brand__name">Imagine<span>Studio</span></span>
+        </a>
+        <span class="chip chip--status"><span class="dot"></span> Powered by Spring AI</span>
+    </header>
+
+    <main class="hero">
+
+        <span class="chip chip--eyebrow reveal" style="--d: 80ms">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10.7l-5 3.6L16.9 21 12 17.3 7.1 21 9 14.3l-5-3.6 6.1-1.9z"/></svg>
+            AI image generation
+        </span>
+
+        <h1 class="hero__title reveal" style="--d: 160ms">
+            Turn your words into
+            <span class="gradient-text">stunning images</span>
+        </h1>
+
+        <p class="hero__subtitle reveal" style="--d: 240ms">
+            Describe anything you can imagine. We'll paint it in seconds in high quality, ready to download.
+        </p>
+
+        <!-- Prompt composer -->
+        <form class="composer reveal" style="--d: 320ms" id="promptForm"
+              th:action="@{/image}" action="/image" method="get">
+
+            <label class="sr-only" for="promptInput">Describe your image</label>
+            <div class="field composer__field">
+                <textarea id="promptInput" name="prompt" rows="3" maxlength="1000" required
+                          placeholder="Describe the image you want to create…"></textarea>
+                <span class="field__count" id="charCount">0 / 1000</span>
+            </div>
+
+            <div class="composer__bar">
+                <div class="styles" role="group" aria-label="Pick a style (optional)">
+                    <button type="button" class="chip chip--style" data-style="photorealistic, highly detailed">📷 Photo</button>
+                    <button type="button" class="chip chip--style" data-style="cinematic lighting, film still">🎬 Cinematic</button>
+                    <button type="button" class="chip chip--style" data-style="soft watercolor painting">🎨 Watercolor</button>
+                    <button type="button" class="chip chip--style" data-style="3D render, soft studio lighting">🧊 3D</button>
+                    <button type="button" class="chip chip--style" data-style="anime illustration, vibrant colors">✨ Anime</button>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--glow composer__submit">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10.7l-5 3.6L16.9 21 12 17.3 7.1 21 9 14.3l-5-3.6 6.1-1.9z"/></svg>
+                    <span>Generate</span>
+                </button>
+            </div>
+        </form>
+
+        <div class="ideas reveal" style="--d: 400ms">
+            <span class="ideas__label">Try:</span>
+            <button type="button" class="chip chip--suggest" data-prompt="A futuristic city floating above the clouds at sunrise">Floating city</button>
+            <button type="button" class="chip chip--suggest" data-prompt="A fox reading a book under a cherry blossom tree">Bookish fox</button>
+            <button type="button" class="chip chip--suggest" data-prompt="A glass coffee cup on a pastel background with soft shadows">Coffee still life</button>
+            <button type="button" class="chip chip--suggest" data-prompt="An astronaut riding a horse across the dunes of Mars">Mars rider</button>
+            <button type="button" class="chip chip--suggest" data-prompt="A cozy cabin in a snowy forest at dusk with warm glowing windows">Snowy cabin</button>
+        </div>
+
+        <p class="hint reveal" style="--d: 440ms">Press <kbd>Ctrl</kbd> + <kbd>Enter</kbd> to generate</p>
+
+        <!-- How it works -->
+        <section class="steps" aria-label="How it works">
+            <article class="step card reveal" style="--d: 520ms">
+                <span class="step__icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4zM14 6l4 4"/></svg>
+                </span>
+                <span class="step__num">01</span>
+                <h2>Describe</h2>
+                <p>Write what you want to see: subject, mood, colours, lighting.</p>
+            </article>
+            <article class="step card reveal" style="--d: 600ms">
+                <span class="step__icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10.7l-5 3.6L16.9 21 12 17.3 7.1 21 9 14.3l-5-3.6 6.1-1.9z"/></svg>
+                </span>
+                <span class="step__num">02</span>
+                <h2>Generate</h2>
+                <p>Spring AI sends your prompt to the image model and creates a 1024 × 1024 image.</p>
+            </article>
+            <article class="step card reveal" style="--d: 680ms">
+                <span class="step__icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+                </span>
+                <span class="step__num">03</span>
+                <h2>Download</h2>
+                <p>View it full size, regenerate for a new take, or save it as a PNG.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="footer reveal" style="--d: 760ms">
+        Built with Spring Boot &amp; Spring AI
+    </footer>
+
+    <!-- Loading overlay shown while the image is generated -->
+    <div class="loader" id="loader" role="status" aria-live="polite" aria-hidden="true">
+        <div class="loader__orb">
+            <span></span><span></span><span></span>
+        </div>
+        <p class="loader__title">Generating your image</p>
+        <p class="loader__msg" id="loaderMsg">Reading your prompt…</p>
+        <p class="loader__time"><span id="loaderTime">0</span>s elapsed</p>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script th:src="@{/js/home.js}" src="../static/js/home.js" defer></script>
+</body>
+</html>

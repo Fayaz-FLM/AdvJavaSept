@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Imagine Studio</title>
+    <meta name="description" content="AI image generation with Spring AI">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" th:href="@{/css/image.css}" href="../static/css/image.css">
+</head>
+<body>
+
+    <!-- Animated background -->
+    <div class="bg" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="blob blob--3"></span>
+        <span class="grid"></span>
+    </div>
+
+    <!-- Header -->
+    <header class="topbar reveal" style="--d: 0ms">
+        <a class="brand" th:href="@{/}" href="index.html" aria-label="Imagine Studio home">
+            <span class="brand__mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 10.7l-5 3.6L16.9 21 12 17.3 7.1 21 9 14.3l-5-3.6 6.1-1.9z"/></svg>
+            </span>
+            <span class="brand__name">Imagine<span>Studio</span></span>
+        </a>
+        <span class="chip chip--status"><span class="dot"></span> Powered by Spring AI</span>
+    </header>
+
+    <main class="layout">
+
+        <!-- Image stage -->
+        <section class="stage reveal" style="--d: 120ms" aria-label="Generated image">
+            <div class="frame" id="frame">
+                <div class="frame__inner">
+                    <div class="skeleton" aria-hidden="true">
+                        <span class="skeleton__shine"></span>
+                        <span class="skeleton__label">Rendering pixels…</span>
+                    </div>
+
+                    <img th:if="${image}" th:src="${image}" th:alt="${param.prompt}"
+                         id="generatedImage" class="frame__img" alt="Generated image">
+
+                    <div th:unless="${image}" class="empty">
+                        <p>No image yet. Describe something below to get started.</p>
+                    </div>
+
+                    <span class="frame__glare" aria-hidden="true"></span>
+                </div>
+            </div>
+
+            <div class="toolbar" th:if="${image}">
+                <a class="btn btn--primary" id="downloadBtn" th:href="${image}" download="imagine-studio.png">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+                    <span>Download</span>
+                </a>
+                <button type="button" class="btn" id="fullscreenBtn">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+                    <span>View full size</span>
+                </button>
+                <button type="button" class="btn" id="regenerateBtn">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
+                    <span>Regenerate</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Side panel -->
+        <aside class="panel">
+
+            <article class="card reveal" style="--d: 220ms" th:if="${param.prompt}">
+                <div class="card__head">
+                    <h2>Your prompt</h2>
+                    <button type="button" class="icon-btn" id="copyPromptBtn" title="Copy prompt" aria-label="Copy prompt">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+                    </button>
+                </div>
+                <blockquote class="prompt" id="promptText" th:text="${param.prompt}">A prompt</blockquote>
+            </article>
+
+            <article class="card reveal" style="--d: 320ms">
+                <h2>Create something new</h2>
+                <form class="form" id="promptForm" th:action="@{/image}" action="/image" method="get">
+                    <label class="sr-only" for="promptInput">Describe your image</label>
+                    <div class="field">
+                        <textarea id="promptInput" name="prompt" rows="4" maxlength="1000" required
+                                  placeholder="A cozy cabin in a snowy forest at dusk, warm lights, cinematic…"
+                                  th:text="${param.prompt}"></textarea>
+                        <span class="field__count" id="charCount">0 / 1000</span>
+                    </div>
+
+                    <div class="suggestions" aria-label="Prompt ideas">
+                        <button type="button" class="chip chip--suggest" data-prompt="A futuristic city floating above the clouds at sunrise, ultra detailed">Floating city</button>
+                        <button type="button" class="chip chip--suggest" data-prompt="A watercolor painting of a fox reading a book under a cherry blossom tree">Watercolor fox</button>
+                        <button type="button" class="chip chip--suggest" data-prompt="Minimalist 3D render of a glass coffee cup on a pastel background, soft shadows">3D product shot</button>
+                        <button type="button" class="chip chip--suggest" data-prompt="An astronaut riding a horse on Mars, cinematic lighting, 35mm photo">Mars rider</button>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary btn--block btn--glow">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10.7l-5 3.6L16.9 21 12 17.3 7.1 21 9 14.3l-5-3.6 6.1-1.9z"/></svg>
+                        <span>Generate image</span>
+                    </button>
+                    <p class="hint">Tip: press <kbd>Ctrl</kbd> + <kbd>Enter</kbd> to generate</p>
+                </form>
+            </article>
+
+            <article class="card reveal" style="--d: 420ms">
+                <h2>Details</h2>
+                <dl class="meta">
+                    <div><dt>Model</dt><dd>gpt-image-1.5</dd></div>
+                    <div><dt>Resolution</dt><dd>1024 × 1024</dd></div>
+                    <div><dt>Quality</dt><dd>High</dd></div>
+                    <div><dt>Format</dt><dd>PNG</dd></div>
+                </dl>
+            </article>
+        </aside>
+    </main>
+
+    <footer class="footer reveal" style="--d: 520ms">
+        Built with Spring Boot &amp; Spring AI
+    </footer>
+
+    <!-- Loading overlay shown while a new image is generated -->
+    <div class="loader" id="loader" role="status" aria-live="polite" aria-hidden="true">
+        <div class="loader__orb">
+            <span></span><span></span><span></span>
+        </div>
+        <p class="loader__title">Generating your image</p>
+        <p class="loader__msg" id="loaderMsg">Reading your prompt…</p>
+        <p class="loader__time"><span id="loaderTime">0</span>s elapsed</p>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full size image" aria-hidden="true">
+        <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Close">&times;</button>
+        <img id="lightboxImg" alt="Generated image, full size">
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script th:src="@{/js/image.js}" src="../static/js/image.js" defer></script>
+</body>
+</html>
